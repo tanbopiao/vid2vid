@@ -220,3 +220,15 @@ If you find this useful for your research, please cite the following paper.
 ## Acknowledgments
 We thank Karan Sapra, Fitsum Reda, and Matthieu Le for generating the segmentation maps for us. We also thank Lisa Rhee for allowing us to use her dance videos for training. We thank William S. Peebles for proofreading the paper.</br>
 This code borrows heavily from [pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix) and [pix2pixHD](https://github.com/NVIDIA/pix2pixHD).
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：NVIDIA/vid2vid（未归档，停更，末次提交 2022-05）
+- 许可：CC BY-NC-SA 4.0（LICENSE.txt 原文核验，非商业）——归内，不对外服务分发，不入激励通道
+- 保存定位：条件视频生成的奠基实现：时空生成器与多尺度判别器的工程参照
+- 保存价值：视频到视频翻译的奠基工程样本：时空生成器、多尺度判别器与连贯性约束的完整实现
+- 利用方案：深读（条件生成与判别器设计）；NC 条款归内不对外服务、不入激励通道
